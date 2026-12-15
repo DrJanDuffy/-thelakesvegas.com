@@ -7,7 +7,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const csp = [
   "default-src 'self'",
   [
-    "script-src 'self' 'unsafe-inline' 'unsafe-eval'",
+    "script-src https://widgetbe.com https://*.widgetbe.com 'self' 'unsafe-inline' 'unsafe-eval'",
     "https://em.realscout.com",
     "https://www.realscout.com",
     "https://assets.calendly.com",
@@ -30,7 +30,7 @@ const csp = [
     "https://fonts.gstatic.com",
   ].join(" "),
   [
-    "connect-src 'self'",
+    "connect-src https://widgetbe.com https://*.widgetbe.com 'self'",
     "https://em.realscout.com",
     "https://www.realscout.com",
     "https://api.anthropic.com",
@@ -44,7 +44,7 @@ const csp = [
     "https://graph.instagram.com",
   ].join(" "),
   [
-    "frame-src 'self'",
+    "frame-src https://widgetbe.com https://*.widgetbe.com 'self'",
     "https://em.realscout.com",
     "https://www.realscout.com",
     "https://calendly.com",
